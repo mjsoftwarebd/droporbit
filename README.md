@@ -19,6 +19,19 @@
   <a href="mailto:droporbit.support@gmail.com">Support</a>
 </p>
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/shots/windows-dashboard.webp" alt="Droporbit Dashboard on Windows, light theme" width="420"><br><strong>Windows Dashboard — light</strong><br>Send and Receive, transfer stats and Quick Tools.</td>
+    <td align="center"><img src="assets/shots/windows-dashboard-dark.webp" alt="Droporbit Dashboard on Windows, dark theme" width="420"><br><strong>Windows Dashboard — dark</strong><br>The same Dashboard in the dark theme.</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/shots/home-default.webp" alt="Droporbit Home on Android, light theme" width="260"><br><strong>Android Home — light</strong><br>Nearby devices, Send and Receive, transfer stats and Quick Tools.</td>
+    <td align="center"><img src="assets/shots/home-default-dark.webp" alt="Droporbit Home on Android, dark theme" width="260"><br><strong>Android Home — dark</strong><br>The same Home screen in the dark theme.</td>
+  </tr>
+</table>
+
 ## Download
 
 | Platform | Requirement | Download |
