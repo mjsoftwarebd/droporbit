@@ -32,3 +32,8 @@ droporbit.support@gmail.com
 Droporbit is based on LocalSend (Apache License 2.0), with a redesigned
 interface and additional features. This repository hosts public releases
 and downloads; the source code is not published here.
+
+## Keywords
+file sharing, file transfer, Android, Windows, same Wi-Fi transfer,
+remote file sharing, LocalSend alternative, AirDrop alternative,
+cross-platform, screen mirror, clipboard sync, link share
