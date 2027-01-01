@@ -19,62 +19,12 @@
   <a href="mailto:droporbit.support@gmail.com">Support</a>
 </p>
 
-<p align="center">
-  <img src="assets/shots/windows-dashboard.webp" alt="Droporbit Dashboard on Windows, light theme" width="820">
-</p>
-
 ## Download
 
 | Platform | Requirement | Download |
 | --- | --- | --- |
 | Android | Android 7.0 or newer (arm64) | [Download APK](https://droporbit.pages.dev/download/android) |
 | Windows | Windows 10/11 (x64) | [Download for Windows](https://droporbit.pages.dev/download/windows) |
-
-## Screenshots
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="assets/shots/home-default.webp" alt="Droporbit Home on Android, light theme, showing a nearby Windows device" width="260"><br>
-      <strong>Home — Android (light)</strong><br>
-      Nearby devices, Send and Receive, Quick Tools.
-    </td>
-    <td align="center" width="50%">
-      <img src="assets/shots/home-default-dark.webp" alt="Droporbit Home on Android, dark theme, showing a nearby Windows device" width="260"><br>
-      <strong>Home — Android (dark)</strong><br>
-      The same Home screen in the dark theme.
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="assets/shots/send.webp" alt="Droporbit Send Files screen with selected files and Smart ZIP" width="260"><br>
-      <strong>Send Files</strong><br>
-      Pick files, apps or games, then tap a device. Smart ZIP packs multiple files automatically.
-    </td>
-    <td align="center" width="50%">
-      <img src="assets/shots/premium.webp" alt="Droporbit Premium screen showing plans and Premium features" width="260"><br>
-      <strong>Droporbit Premium</strong><br>
-      Remote, Screen Mirror, Link Share, 9 themes and unlimited multi-device.
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="assets/shots/home-crystal.webp" alt="Droporbit Home in the Crystal Glass premium theme" width="260"><br>
-      <strong>Crystal Glass theme</strong><br>
-      One of the 9 premium Liquid Glass themes.
-    </td>
-    <td align="center" width="50%">
-      <img src="assets/shots/settings-crystal.webp" alt="Droporbit Settings screen in the Crystal Glass theme" width="260"><br>
-      <strong>Settings</strong><br>
-      Appearance, language and transfer options.
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <img src="assets/shots/windows-dashboard-dark.webp" alt="Droporbit Dashboard on Windows, dark theme" width="820"><br>
-  <strong>Dashboard — Windows (dark)</strong>
-</p>
 
 ## Features
 
