@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="Droporbit logo" width="140">
+  <img src="assets/droporbit-logo-v2.png" alt="Droporbit logo" width="140">
 </p>
 
 <h1 align="center">Droporbit</h1>
