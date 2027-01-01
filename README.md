@@ -2,9 +2,9 @@
 
 Fast, simple file sharing between Android and Windows — by **MJ Software BD**.
 
-🌐 Website: https://droporbit.pages.dev/
-⬇️ Download: https://droporbit.pages.dev/#get
-📦 Latest release: https://github.com/mjsoftwarebd/droporbit/releases/latest
+ Website: https://droporbit.pages.dev/
+⬇ Download: https://droporbit.pages.dev/#get
+ Latest release: https://github.com/mjsoftwarebd/droporbit/releases/latest
 
 ## Free forever
 - Same Wi-Fi sending to up to 3 devices at once
